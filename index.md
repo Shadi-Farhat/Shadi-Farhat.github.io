@@ -24,16 +24,15 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/Shadi-Farhat/Shadi-Farhat.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/Shadi-Farhat/Shadi-Farhat.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
 ---
 
 ## 📈 Big-O cheat sheet (what I learned)
-complexity-analysis/
-array-list/
-linked-list/
-stacks-queues/
-searching-hashing/
-sorting/
-
+I learned complexity-analysis
+,array-list
+,linked-list
+,stacks-queues
+,searching-hashing
+and sorting
+my favourite was sorting. 
  and what did you learn?*
