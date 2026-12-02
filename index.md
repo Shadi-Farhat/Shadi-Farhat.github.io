@@ -2,7 +2,7 @@
 title: Shadi Farhat
 ---
 
-# Hi, Shadi Farhat 👋
+# Hi, I'M Shadi Farhat 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
